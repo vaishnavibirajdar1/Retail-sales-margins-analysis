@@ -1,0 +1,4 @@
+test,expected,observed
+Net sales Jan Office,40500.0,40500.0
+Total gross profit,244662.88,244662.88
+Row count reconcile,483.0,483.0
